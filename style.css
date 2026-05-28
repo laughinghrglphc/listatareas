@@ -1,0 +1,17 @@
+.secret {
+  color: white;
+  background: white;
+  user-select: text;
+}
+
+.secret::selection {
+  background: black;
+  color: crimson;
+
+  text-shadow:
+    0 0 5px crimson,
+    0 0 15px red,
+    0 0 25px darkred;
+
+  letter-spacing: 4px;
+}
